@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jmcm"
+version = "0.2.0"
+description = "Joint mean-covariance models for longitudinal data (maintained fork with correctness and performance fixes)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE.txt"]
+authors = [{ name = "Xuerui Yang", email = "xuerui-yang@outlook.com" }]
+keywords = [
+    "longitudinal data",
+    "joint mean-covariance model",
+    "modified Cholesky decomposition",
+    "statistics",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = [
+    "numpy>=1.20",
+    "pandas>=1.2",
+    "scipy>=1.6",
+    "patsy>=0.5",
+    "tabulate>=0.8",
+    "matplotlib>=3.3",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=6"]
+
+[project.urls]
+Homepage = "https://github.com/Xuerui-Yang/jmcm"
+Repository = "https://github.com/Xuerui-Yang/jmcm"
+
+[tool.setuptools]
+packages = ["jmcm", "jmcm.core"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
